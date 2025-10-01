@@ -1,0 +1,4 @@
+- [x] Modify index.html: Add hamburger button and wrap nav items in nav-menu div
+- [x] Update styles.css: Add hamburger styles, nav-menu styles, and mobile media query
+- [x] Update magazine.js: Add toggle functionality for hamburger menu
+- [ ] Test the hamburger menu on mobile view

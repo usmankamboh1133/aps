@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Gallery of Army Public School showcasing events, activities, and campus life.">
+    <title>Gallery - Army Public School</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <h1>Army Public School</h1>
+        </div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="admissions.html">Admissions</a></li>
+            <li><a href="news.html">News</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="gallery.html" class="active">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <a href="admissions.html" class="btn-apply">Apply Now</a>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-text">
+                <img src="logo.webp" alt="Army Public School Logo" class="site-logo" />
+
+                <h1>School Gallery</h1>
+                <p>Explore moments from our school life, events, and achievements.</p>
+                <a href="#gallery" class="btn-outline">View Gallery</a>
+            </div>
+            <div class="hero-img">
+                <img src="gd.jpg" alt="School Gallery">
+            </div>
+        </section>
+
+        <section id="gallery" class="gallery-grid">
+            <img src="pcd3.jpg" alt="Educational activity 1" onclick="openModal(this.src)">
+            <img src="ed2.jpg" alt="Educational activity 2" onclick="openModal(this.src)">
+            <img src="ed3.jpg" alt="Educational activity 3" onclick="openModal(this.src)">
+            <img src="gd.jpg" alt="Graduation day" onclick="openModal(this.src)">
+            <img src="gd1.jpg" alt="Graduation ceremony 1" onclick="openModal(this.src)">
+            <img src="gd2.jpg" alt="Graduation ceremony 2" onclick="openModal(this.src)">
+            <img src="gd6.jpg" alt="Graduation ceremony 3" onclick="openModal(this.src)">
+            <img src="ma1.jpg" alt="Military appreciation 1" onclick="openModal(this.src)">
+            <img src="p1.jpg" alt="Project 1" onclick="openModal(this.src)">
+            <img src="p2.jpg" alt="Project 2" onclick="openModal(this.src)">
+            <img src="pcd1.jpg" alt="PCD activity 1" onclick="openModal(this.src)">
+            <img src="pcd2.jpg" alt="PCD activity 2" onclick="openModal(this.src)">
+            <img src="pcd3.jpg" alt="PCD activity 3" onclick="openModal(this.src)">
+            <img src="ptm1.jpg" alt="PTM 1" onclick="openModal(this.src)">
+            <img src="ptm2.jpg" alt="PTM 2" onclick="openModal(this.src)">
+            <img src="ptm3.jpg" alt="PTM 3" onclick="openModal(this.src)">
+            <img src="wst1.jpg" alt="Workshop 1" onclick="openModal(this.src)">
+            <img src="wst2.jpg" alt="Workshop 2" onclick="openModal(this.src)">
+            <img src="wst3.jpg" alt="Workshop 3" onclick="openModal(this.src)">
+            <img src="fld1.jpg" alt="Field activity 1" onclick="openModal(this.src)">
+            <img src="fld2.jpg" alt="Field activity 2" onclick="openModal(this.src)">
+            <img src="fld3.jpg" alt="Field activity 3" onclick="openModal(this.src)">
+            <img src="animal1.jpg" alt="Animal 1" onclick="openModal(this.src)">
+            <img src="animal2.jpg" alt="Animal 2" onclick="openModal(this.src)">
+            <img src="animal3.jpg" alt="Animal 3" onclick="openModal(this.src)">
+            <img src="as1.jpg" alt="Activity 1" onclick="openModal(this.src)">
+            <img src="as2.jpg" alt="Activity 2" onclick="openModal(this.src)">
+        </section>
+
+        <!-- Modal for image enlargement -->
+        <div id="modal" class="modal">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <img class="modal-content" id="modal-img">
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Army Public School. All Rights Reserved.</p>
+    </footer>
+
+    <script src="magazine.js"></script>
+</body>
+
+</html>
